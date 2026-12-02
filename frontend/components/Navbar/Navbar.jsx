@@ -16,11 +16,13 @@ export default function Navbar() {
         >
           {[
             ['Home', '/'],
+            ['Dashboard', '/dashboard'],
             ['Users', '/users'],
+            ['Stripe', '/stripe'],
             ['About', '/about'],
             ['Contact', '/contact'],
             ['Login', '/login'],
-            ['signup', '/signup'],
+            ['Sign up', '/signup'],
           ].map(([label, href]) => (
             <Link
               key={href}

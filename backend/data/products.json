@@ -1,0 +1,50 @@
+[
+  {
+    "id": "tshirt-classic",
+    "name": "Classic T-Shirt",
+    "description": "Soft cotton tee with a relaxed fit.",
+    "price": 1999,
+    "currency": "usd",
+    "emoji": "👕"
+  },
+  {
+    "id": "hoodie-premium",
+    "name": "Premium Hoodie",
+    "description": "Warm fleece hoodie for everyday wear.",
+    "price": 4999,
+    "currency": "usd",
+    "emoji": "🧥"
+  },
+  {
+    "id": "mug-ceramic",
+    "name": "Ceramic Mug",
+    "description": "12oz ceramic mug for your morning coffee.",
+    "price": 1299,
+    "currency": "usd",
+    "emoji": "☕"
+  },
+  {
+    "id": "cap-snapback",
+    "name": "Snapback Cap",
+    "description": "Adjustable cap with a flat brim.",
+    "price": 2499,
+    "currency": "usd",
+    "emoji": "🧢"
+  },
+  {
+    "id": "stickers-pack",
+    "name": "Sticker Pack",
+    "description": "Set of 5 weatherproof vinyl stickers.",
+    "price": 799,
+    "currency": "usd",
+    "emoji": "✨"
+  },
+  {
+    "id": "notebook-dotted",
+    "name": "Dotted Notebook",
+    "description": "A5 hardcover notebook with dotted pages.",
+    "price": 1599,
+    "currency": "usd",
+    "emoji": "📓"
+  }
+]
